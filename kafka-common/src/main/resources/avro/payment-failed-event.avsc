@@ -1,0 +1,14 @@
+{
+  "namespace": "com.kafkalearn.events",
+  "type": "record",
+  "name": "PaymentFailedEvent",
+  "doc": "Event emitted when payment processing fails",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "reason", "type": "string"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "retryCount", "type": "int", "default": 0},
+    {"name": "eventVersion", "type": "string", "default": "1.0"}
+  ]
+}

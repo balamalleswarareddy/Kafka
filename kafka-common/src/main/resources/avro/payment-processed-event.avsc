@@ -1,0 +1,15 @@
+{
+  "namespace": "com.kafkalearn.events",
+  "type": "record",
+  "name": "PaymentProcessedEvent",
+  "doc": "Event emitted when payment is successfully processed",
+  "fields": [
+    {"name": "paymentId", "type": "string"},
+    {"name": "orderId", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "paymentMethod", "type": "string"},
+    {"name": "status", "type": "string"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "eventVersion", "type": "string", "default": "1.0"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "namespace": "com.kafkalearn.events",
+  "type": "record",
+  "name": "OrderCreatedEvent",
+  "doc": "Event emitted when a new order is created. Documentation: docs/kafka-concepts/event-schemas.md",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Unique order identifier (UUID)"
+    },
+    {
+      "name": "customerId",
+      "type": "string",
+      "doc": "Customer identifier"
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "OrderItem",
+          "fields": [
+            {"name": "productId", "type": "string"},
+            {"name": "quantity", "type": "int"},
+            {"name": "price", "type": "double"}
+          ]
+        }
+      },
+      "doc": "List of items in the order"
+    },
+    {
+      "name": "totalAmount",
+      "type": "double",
+      "doc": "Total order amount"
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Event timestamp (epoch milliseconds)"
+    },
+    {
+      "name": "eventVersion",
+      "type": "string",
+      "default": "1.0",
+      "doc": "Schema version for compatibility tracking"
+    }
+  ]
+}

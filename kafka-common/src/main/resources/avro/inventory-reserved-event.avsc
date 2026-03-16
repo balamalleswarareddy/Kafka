@@ -1,0 +1,13 @@
+{
+  "namespace": "com.kafkalearn.events",
+  "type": "record",
+  "name": "InventoryReservedEvent",
+  "doc": "Event emitted when inventory is successfully reserved",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "productId", "type": "string"},
+    {"name": "quantity", "type": "int"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "eventVersion", "type": "string", "default": "1.0"}
+  ]
+}
