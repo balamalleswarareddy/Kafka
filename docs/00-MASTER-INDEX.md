@@ -191,22 +191,36 @@ Estimated time: 8-12 weeks of focused study
 
 ---
 
+### 12. Kafka Security (`/docs/kafka-security/`)
+
+**Authentication, Authorization & Data Protection**
+
+- `01-gateway-authentication-jwt.md` - Gateway-level authentication using JWT, token generation, validation filters, propagating identity into Kafka headers
+- `02-service-to-service-authentication.md` - mTLS, SASL/PLAIN, SASL/SCRAM, SASL/OAUTHBEARER, certificate management
+- `03-role-based-authorization.md` - Kafka ACLs, OPA custom authorizer, application-level RBAC
+- `04-securing-api-endpoints.md` - TLS configuration, rate limiting, input validation, topic injection prevention, field-level encryption, PII masking
+
+**Status**: 4/4 Complete
+
+---
+
 ## 📈 Progress Tracking
 
 | Section | Files | Status | Completion |
 |---------|-------|--------|------------|
-| Architecture | 6 | 1/6 | 17% |
-| Producers | 7 | 0/7 | 0% |
-| Consumers | 7 | 0/7 | 0% |
-| Failure Handling | 6 | 0/6 | 0% |
-| Guarantees | 6 | 0/6 | 0% |
-| Stream Processing | 8 | 0/8 | 0% |
-| Patterns | 7 | 0/7 | 0% |
-| Schema | 6 | 0/6 | 0% |
-| Testing | 7 | 0/7 | 0% |
-| Monitoring | 8 | 0/8 | 0% |
-| Cloud | 8 | 0/8 | 0% |
-| **TOTAL** | **76** | **1/76** | **1.3%** |
+| Architecture | 6 | 6/6 | 100% |
+| Producers | 7 | 7/7 | 100% |
+| Consumers | 7 | 7/7 | 100% |
+| Failure Handling | 6 | 6/6 | 100% |
+| Guarantees | 6 | 6/6 | 100% |
+| Stream Processing | 8 | 8/8 | 100% |
+| Patterns | 7 | 7/7 | 100% |
+| Schema | 6 | 6/6 | 100% |
+| Testing | 7 | 7/7 | 100% |
+| Monitoring | 8 | 8/8 | 100% |
+| Cloud | 8 | 8/8 | 100% |
+| Security | 4 | 4/4 | 100% |
+| **TOTAL** | **80** | **80/80** | **100%** |
 
 ---
 
@@ -236,7 +250,13 @@ Estimated time: 8-12 weeks of focused study
 3. Performance tuning
 4. Troubleshooting
 
-### Phase 5: Mastery (Weeks 11-12)
+### Phase 5: Security (Weeks 11-12)
+1. Kafka Security (all files)
+2. Gateway authentication with JWT
+3. Service-to-service authentication (mTLS, SASL)
+4. Role-based authorization and securing APIs
+
+### Phase 6: Mastery (Weeks 13-14)
 1. Multi-region deployments
 2. Chaos engineering
 3. Cost optimization
